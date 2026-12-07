@@ -76,6 +76,7 @@ a:hover {
     list-style: none;
     gap: 0.4rem;
     align-items: center;
+    margin-left: auto;
 }
 .nav-item {
     position: relative;
